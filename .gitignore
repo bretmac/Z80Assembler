@@ -1,0 +1,33 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NCrunch
+*.ncrunchsolution.user
+*.ncrunchproject.user
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet and package artifacts
+*.nupkg
+*.snupkg
+.nuget/
+
+# Publish output
+publish/
+artifacts/
+
+# OS files
+.DS_Store
+Thumbs.db
